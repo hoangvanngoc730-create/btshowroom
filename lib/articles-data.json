@@ -1,36 +1,38 @@
 [
   {
-    "slug": "example-review-premium-product-x",
-    "title": "Example Review: Premium Product X Hands-On Test",
-    "date": "2026-01-15",
-    "category": "reviews",
+    "slug": "oled-vs-qled-vs-mini-led",
+    "title": "OLED vs QLED vs Mini-LED: Which TV Tech Should You Buy?",
+    "date": "2026-12-08",
+    "category": "tv-reviews",
     "tags": [
-      "review",
-      "example",
-      "template"
+      "tv",
+      "oled",
+      "qled",
+      "mini-led",
+      "comparison"
     ],
-    "author": "Editorial Team",
-    "featuredImage": "",
-    "excerpt": "A complete example review article demonstrating the template's frontmatter fields, rating badge, price display and pinned carousel placement.",
-    "content": "# Example Review: Premium Product X Hands-On Test\n\nThis is a **pinned example article**. Articles with `pinned: true` appear in the homepage hero carousel first. Copy this file, change the frontmatter values, and you have a new published article.\n\n## Why Trust Our Reviews\n\nOur testing process covers four dimensions:\n\n- **Performance** — lab-tested under standardized conditions\n- **Build quality** — 30-day continuous use assessment\n- **Value** — compared against 5 competitors in the same price bracket\n- **Support** — warranty and after-sales responsiveness\n\n> Tip: blockquotes, tables, and lists are all styled by the built-in typography system.\n\n## Spec Comparison\n\n| Parameter | Product X | Competitor A | Competitor B |\n|-----------|-----------|--------------|--------------|\n| Weight | 1.2 kg | 1.4 kg | 0.9 kg |\n| Battery life | 12 h | 10 h | 8 h |\n| Warranty | 2 years | 1 year | 2 years |\n| Price | $299 | $349 | $259 |\n\n## Who Should Buy It\n\n**Recommended for:** enthusiasts who need top-tier performance and don't mind paying a premium.\n\n**Skip it if:** you only use it occasionally — Competitor B offers 80% of the performance at a lower price.\n\n## Verdict\n\nProduct X earns its price with excellent performance and a two-year warranty. [Check current price here](https://example.com/affiliate-link) — this is where your affiliate link goes.\n\n*Rating: 4.7/5 — update the `rating` field in frontmatter to change the star badge.*",
+    "author": "BT Showroom Test Bench",
+    "featuredImage": "https://images.unsplash.com/photo-1692188071339-2825a8a997f1?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHx3YXRjaGluZyUyMHR2JTIwbGl2aW5nJTIwcm9vbXxlbnwwfDB8fHwxNzk2OTE3NDA3fDA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop",
+    "excerpt": "The three big TV technologies compared in plain English: picture quality in a bright room, gaming latency, burn-in risk and the price reality of 2026 panels.",
+    "content": "# OLED vs QLED vs Mini-LED: Which TV Tech Should You Buy?\n\nWalk into any showroom and the marketing hits you in three flavours: OLED, QLED, Mini-LED. They're genuinely different technologies with different strengths — here's the honest breakdown after months on the test bench.\n\n## The Short Answer\n\n- **Dark room, movie nights, best all-round picture:** OLED\n- **Bright living room, daytime sport, max brightness per pound:** Mini-LED\n- **Colour punch on a tighter budget:** QLED\n\n## Head-to-Head\n\n| Factor | OLED | QLED | Mini-LED |\n|---|---|---|---|\n| Black levels | Perfect (per-pixel) | Good | Very good |\n| Peak brightness | Moderate | Good | Excellent |\n| Bright-room picture | Fair | Good | Excellent |\n| Gaming response | Best (sub-1ms) | Good | Good |\n| Burn-in risk | Low but real | None | None |\n| 55\" entry price | Higher | Lowest | Mid |\n\n## What the Spec Sheet Won't Tell You\n\n**OLED burn-in is rarer than forums suggest.** With normal varied viewing it's a non-issue in 2026. Static logos for 8 hours a day? Consider Mini-LED.\n\n**Mini-LED local dimming zones matter more than the badge.** A 300-zone panel and a 1,000-zone panel behave very differently — budget Mini-LEDs can show haloing around subtitles in dark scenes.\n\n**QLED is a colour filter, not a panel type.** It's LCD underneath. That's fine — just don't pay an OLED premium for it.\n\n## Gaming\n\nIf you own a current-gen console, OLED's near-instant pixel response and 120Hz+ support make it the pick. Check HDMI 2.1 across ALL ports — some sets only put it on one.\n\n## Verdict\n\nFor most living rooms in 2026, a good Mini-LED delivers 90% of OLED's picture with double the brightness and none of the price premium. OLED remains the connoisseur's choice for dim rooms and film. Full model-by-model reviews with measurements are on the way — follow along before you buy.\n\n---\n\n*Cover photo: Photo by Kevin Woblick on Unsplash*",
     "rating": 4.7,
-    "price": "$299",
+    "price": "from £649",
     "pinned": true
   },
   {
-    "slug": "example-buying-guide-first-product",
-    "title": "Example Buying Guide: How to Choose Your First Product",
-    "date": "2026-01-16",
-    "category": "guides",
+    "slug": "projector-or-tv-choose-big-screen",
+    "title": "Projector or TV? How to Choose Your Big Screen",
+    "date": "2026-12-09",
+    "category": "home-cinema-guides",
     "tags": [
-      "buying-guide",
-      "beginner",
-      "example"
+      "projector",
+      "home cinema",
+      "buying guide"
     ],
-    "author": "Editorial Team",
-    "featuredImage": "",
-    "excerpt": "A walkthrough of a standard buying guide structure: needs analysis, budget tiers, feature checklist, and final recommendations.",
-    "content": "# Example Buying Guide: How to Choose Your First Product\n\nBuying guides target readers early in the purchase funnel. A proven structure:\n\n## 1. Define Your Needs\n\nAnswer three questions before comparing anything:\n\n1. **What problem are you solving?** Write it down in one sentence.\n2. **How often will you use it?** Daily use justifies a higher budget.\n3. **What's your hard budget cap?** Include accessories and consumables.\n\n## 2. Know the Three Price Tiers\n\n- **Budget ($50–100):** reliable basics, fewer convenience features\n- **Mid-range ($100–300):** best value for most buyers\n- **Premium ($300+):** marginal gains, better build and support\n\n## 3. The Feature Checklist\n\nRate each candidate on the features that actually matter to you:\n\n| Feature | Must-have? | Product X | Product Y |\n|---------|-----------|-----------|-----------|\n| Fast charging | Yes | ✅ | ✅ |\n| App control | Nice to have | ✅ | ❌ |\n| Offline mode | Yes | ❌ | ✅ |\n\n## 4. Final Recommendation\n\nGive one clear pick per budget tier, then link to your full reviews:\n\n- Best overall: [Product X review](/article/example-review-premium-product-x)\n- Best budget: your pick here\n- Best premium: your pick here\n\n---\n\nDuplicate this file as a starting point for every new guide.",
+    "author": "BT Showroom Test Bench",
+    "featuredImage": "https://images.unsplash.com/photo-1586899028174-e7098604235b?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHx3YXRjaGluZyUyMHR2JTIwbGl2aW5nJTIwcm9vbXxlbnwwfDB8fHwxNzk2OTE3NDA3fDA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop",
+    "excerpt": "The honest decision framework for projector vs TV: room lighting, throw distance, running costs and the lifestyle factors spec sheets never mention.",
+    "content": "# Projector or TV? How to Choose Your Big Screen\n\nA 100-inch image for the price of a 55-inch TV sounds like a magic trick — and for the right room, it is. For the wrong room, it's an expensive lesson. Here's how to know which one you're in.\n\n## Question 1: Can You Control the Light?\n\nThis single question decides it. Projectors thrive in darkness and struggle in daylight. If your viewing room has big, uncovered south-facing windows and you mostly watch in the afternoon, a bright TV wins. Blackout blinds or curtains flip the answer.\n\n## Question 2: Where Will It Sit?\n\n| Setup | Throw needed (100\" image) | Notes |\n|---|---|---|\n| Standard throw | ~2.5–3 m behind you | Ceiling mount, cabling |\n| Short throw | ~1 m | Sits near the wall |\n| Ultra-short throw (UST) | Centimetres | Sits ON the TV cabinet |\n\nUST projectors changed the game — they sit where a TV would, throw upward onto a wall, and avoid most shadowing. They're the practical route for most homes, at a premium.\n\n## Question 3: What's Your Real Budget?\n\nThe projector price is never the whole price. Add a screen (or accept a compromised wall), a sound solution — projectors have negligible built-in audio — and possibly a mount and cables. A £700 projector often lands at £1,000 all-in.\n\n## The Lifestyle Factors\n\n- **Daily TV and daytime sport:** TV, no contest\n- **Movie nights and gaming sessions in the dark:** Projector magic\n- **Living room used by the whole family all day:** TV\n- **Dedicated or convertible media room:** Projector\n\n## Our Take\n\nBuy the projector for the experience, the TV for the everyday. Many homes end up with both — a modest TV for daily viewing and a projector for event cinema. If you only buy one and your room is bright, buy the TV. If you can darken the room, the projector rewards you every single movie night.\n\n---\n\n*Cover photo: Photo by Mollie Sivaram on Unsplash*",
     "pinned": false
   }
 ]
