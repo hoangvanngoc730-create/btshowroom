@@ -1,0 +1,35 @@
+[
+  {
+    "slug": "tv-reviews",
+    "name": "TV Reviews",
+    "keywords": [
+      "best tv reviews",
+      "tv reviews review",
+      "tv reviews buying guide",
+      "top rated tv reviews",
+      "how to choose tv reviews"
+    ]
+  },
+  {
+    "slug": "projector-reviews",
+    "name": "Projector Reviews",
+    "keywords": [
+      "best projector reviews",
+      "projector reviews review",
+      "projector reviews buying guide",
+      "top rated projector reviews",
+      "how to choose projector reviews"
+    ]
+  },
+  {
+    "slug": "home-cinema-guides",
+    "name": "Home Cinema Guides",
+    "keywords": [
+      "best home cinema guides",
+      "home cinema guides review",
+      "home cinema guides buying guide",
+      "top rated home cinema guides",
+      "how to choose home cinema guides"
+    ]
+  }
+]
