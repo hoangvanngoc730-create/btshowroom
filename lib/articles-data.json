@@ -104,5 +104,40 @@
     "excerpt": "What actually matters in a soundbar: channels, real Atmos, subwoofer wiring, and the price points where quality genuinely jumps.",
     "content": "# Soundbar Buying Guide: Dolby Atmos Without the Confusion\n\nTV speakers have improved about as much as airline food. A soundbar fixes that for less than the price of a proper AV system — if you buy at the right tiers.\n\n## What the Numbers Mean\n\nA \"5.1.2\" soundbar breaks down as: 5 surround channels, 1 subwoofer, 2 height channels (the Atmos part). For most living rooms:\n\n- **2.1** (stereo + sub) — dialogue and general uplift, honestly fine for news and casual TV\n- **3.1** — adds a dedicated centre channel, and that's where dialogue clarity lives\n- **5.1.2** — genuine surround + height, the entry to real Atmos\n\n**The Atmos caveat:** without ceiling bounce or height speakers, Atmos soundbars mostly deliver slightly wider sound. It's good, not transformative. Pay for the sub and centre channel first.\n\n## The Three Tiers That Matter\n\n| Budget | What you get | Verdict |\n|---|---|---|\n| Under £150 | 2.1, virtual surround | Better than TV speakers; that's the claim |\n| £200-400 | 3.1 to 5.1.2, wireless sub | **The sweet spot** |\n| £500+ | Flagship Atmos, rear kits | Diminishing returns past £700 |\n\n## The Checks Before Buying\n\n1. **HDMI eARC input** — not optical. Optical can't carry lossless Atmos; you'll be silently downgraded.\n2. **Subwoofer: wireless included?** Some budget bars charge extra or tether it.\n3. **Room size match** — bars over £500 are built for big rooms and can overwhelm small ones.\n4. **Dialogue enhancement mode** — genuinely useful, increasingly standard. Test it in-store.\n\n## The Setup Mistake Everyone Makes\n\nThe soundbar goes *below* the TV, unobstructed, 5-10cm from the wall — not inside a cabinet, not behind the TV's feet. Half of \"bad soundbar\" reviews are actually cabinet muffling.\n\n## Our Take\n\nFor a normal living room: a £250-350 3.1.2 system with a wireless sub and HDMI eARC covers 95% of viewing. Add rears only if you watch a lot of movies — and spend the flagship savings on room placement instead.\n\n---\n\n*Cover photo: Photo by Alex Litvin on Unsplash*",
     "pinned": false
+  },
+  {
+    "slug": "hdmi-cables-explained",
+    "title": "HDMI and Cables Explained: Stop Overpaying",
+    "date": "2026-12-02",
+    "category": "av-buying-guides",
+    "tags": [
+      "hdmi",
+      "cables",
+      "buying guide"
+    ],
+    "author": "BT Showroom Test Bench",
+    "featuredImage": "https://images.unsplash.com/photo-1521607630287-ee2e81ad3ced?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHxzb3VuZGJhciUyMHR2JTIwYXVkaW98ZW58MHwwfHx8MTc5NjkyMTg5Mnww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop",
+    "excerpt": "HDMI 2.1, eARC, 8K branding and the £90 cable myth — the connection guide that saves your home cinema budget from the cable aisle's margin machine.",
+    "content": "# HDMI and Cables Explained: Stop Overpaying\n\nThe cable aisle is the highest-margin corner of any electronics store, built on one fear: that a £10 cable will somehow strangle your £800 TV. Here's what actually matters.\n\n## The Versions That Matter\n\n| Label | What it carries | You need it for |\n|---|---|---|\n| HDMI 2.0 (\"Premium\") | 4K60, HDR | Most people, most TVs |\n| HDMI 2.1 (\"Ultra/8K\") | 4K120, 8K, VRR | Current-gen gaming, high-refresh |\n| eARC | Full audio return | Soundbars/AVR — lossless Atmos |\n\n**The catch:** \"HDMI 2.1\" is a spec umbrella — cheap cables can carry the badge without certified bandwidth. The reliable labels are the certification marks: **Premium High Speed** (4K60) and **Ultra High Speed** (4K120+). A certified £12 cable beats an uncertified £60 one, measurably.\n\n## The £90 Cable Myth\n\nDigital signals don't \"degrade\" like analogue — a certified cable delivers the bits or visibly fails (sparkles, dropouts). There is no picture-quality gradient between a working £10 cable and a working £90 one. The expensive cable's market exists entirely in the fear gap. Buy certified, buy short, done.\n\n## The eARC Detail\n\nIf a soundbar or receiver is in your future, ONE cable matters most: TV → soundbar, HDMI **eARC**. It carries lossless Atmos from every app on the TV. Optical (the fallback) can't — it quietly downgrades everything to compressed audio. This is the single most-fumbled connection in home cinema.\n\n## Cable Length Reality\n\nUnder 2m: almost anything certified works. Past 5m at 4K120: active/optical cables — the one place spending more is engineering, not marketing. Measure before buying; coils of excess cable behind cabinets do nothing but collect dust.\n\n## The Checklist\n\n1. Certified (Premium/Ultra High Speed badge)\n2. As short as the installation allows\n3. eARC on the TV→soundbar run\n4. £10-15 each; spend the savings on speakers\n\nThe picture from a certified budget cable is bit-identical to the boutique one. Put the difference into something that actually renders — the screen, the sound, not the wire between them.\n\n---\n\n*Cover photo: Photo by Thom Milkovic on Unsplash*",
+    "pinned": false
+  },
+  {
+    "slug": "best-soundbars-under-200",
+    "title": "Best Soundbars Under £200",
+    "date": "2026-12-01",
+    "category": "soundbar-reviews",
+    "tags": [
+      "soundbar",
+      "budget",
+      "review",
+      "audio"
+    ],
+    "author": "BT Showroom Test Bench",
+    "featuredImage": "https://images.unsplash.com/photo-1694032007593-8ead82259b11?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHxzb3VuZGJhciUyMHR2JTIwYXVkaW98ZW58MHwwfHx8MTc5NjkyMTg5Mnww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop",
+    "excerpt": "The sub-£200 soundbar field finally delivers genuine Atmos and dialogue clarity. Our current picks by room size — plus the one spec that disqualifies half the market.",
+    "content": "# Best Soundbars Under £200\n\nThe budget soundbar class crossed the quality line: real (if modest) Atmos, wireless subs at £150, and dialogue processing that solves the \"mumbling dialogue\" complaint that drives most people to the category in the first place.\n\n## The Disqualifying Spec\n\nBefore any pick: **HDMI eARC input**. A soundbar without it (still half the budget market) can't carry lossless audio from your TV — you'll be silently downgraded forever. Optical-only bars are 2015's technology wearing 2026's price. Check first, everything else second.\n\n## The Picks\n\n| Room | Pick profile | Why |\n|---|---|---|\n| Small (TV ≤49\") | 2.1 channel, ~£99-129 | Stereo + sub is genuinely enough in small rooms |\n| Medium living room | 3.1.2 + wireless sub, ~£150-199 | The value sweet spot — centre channel + Atmos |\n| Bright/echoey room | Any bar with strong dialogue mode | Room correction matters more than channel count |\n\n**The sweet spot:** £150-199 gets a dedicated centre channel (dialogue lives there), a wireless sub you can hide, and height drivers that add genuine width. The £99 tier is fine for a bedroom; below £80, honestly, save the money toward next tier.\n\n## What £200 Doesn't Buy\n\n- Flagship noise cancellation or room-mapping — the reflections modelling that defines £500+ bars\n- Rear speakers in the box — budget Atmos is front-stage width, not surround\n- Multichannel inputs — one HDMI in, and that's fine because your TV is the switcher\n\n## The Setup Truth\n\nThe sub placement (front corner, 30cm+ from walls) and the dialogue-mode toggle do more for budget soundbars than any £80 price jump. And the bar's position matters: below the TV, unobstructed, never inside a cabinet — half of \"bad budget soundbar\" reviews are furniture muffling.\n\n## Verdict\n\n£99 for small rooms, £150-199 with HDMI eARC for everything else. The budget class stopped being a compromise the year dialogue processing arrived — buy the centre channel, place the sub properly, and your TV's muttering days are over.\n\n---\n\n*Cover photo: Photo by Adam Kenton on Unsplash*",
+    "rating": 4.2,
+    "price": "from £99",
+    "pinned": false
   }
 ]

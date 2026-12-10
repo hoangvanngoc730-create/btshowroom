@@ -32,6 +32,18 @@ export const siteConfig: SiteConfig = {
       slug: 'home-cinema-guides',
       description: 'Home Cinema Guides articles and buying advice',
     },
+    {
+      id: 'category-4',
+      name: 'Soundbar Reviews',
+      slug: 'soundbar-reviews',
+      description: 'Soundbar Reviews articles and buying advice',
+    },
+    {
+      id: 'category-5',
+      name: 'AV Buying Guides',
+      slug: 'av-buying-guides',
+      description: 'AV Buying Guides articles and buying advice',
+    },
   ],
 };
 
