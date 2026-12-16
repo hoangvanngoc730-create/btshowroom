@@ -6,7 +6,7 @@ category: "home-cinema-guides"
 author: "BT Showroom Test Bench"
 date: "2026-12-05"
 tags: ["av receiver", "audio", "guide"]
-featuredImage: "https://images.unsplash.com/photo-1710131459450-7c384b8be18f?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwzfHxwcm9qZWN0b3IlMjBob21lJTIwdGhlYXRlcnxlbnwwfDB8fHwxNzk2OTE4ODU4fDA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/home-cinema-guides/seed_1b31da79f5.jpg"
 ---
 
 # AV Receivers Explained: Do You Still Need One?

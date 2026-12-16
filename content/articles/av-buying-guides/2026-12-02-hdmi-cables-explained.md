@@ -6,7 +6,7 @@ category: "av-buying-guides"
 author: "BT Showroom Test Bench"
 date: "2026-12-02"
 tags: ["hdmi", "cables", "buying guide"]
-featuredImage: "https://images.unsplash.com/photo-1521607630287-ee2e81ad3ced?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHxzb3VuZGJhciUyMHR2JTIwYXVkaW98ZW58MHwwfHx8MTc5NjkyMTg5Mnww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/av-buying-guides/seed_2ab92e77b6.jpg"
 ---
 
 # HDMI and Cables Explained: Stop Overpaying

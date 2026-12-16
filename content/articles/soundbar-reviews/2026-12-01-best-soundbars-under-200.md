@@ -8,7 +8,7 @@ date: "2026-12-01"
 tags: ["soundbar", "budget", "review", "audio"]
 rating: 4.2
 price: "from £99"
-featuredImage: "https://images.unsplash.com/photo-1694032007593-8ead82259b11?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHxzb3VuZGJhciUyMHR2JTIwYXVkaW98ZW58MHwwfHx8MTc5NjkyMTg5Mnww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/soundbar-reviews/seed_26e0fbb237.jpg"
 ---
 
 # Best Soundbars Under £200

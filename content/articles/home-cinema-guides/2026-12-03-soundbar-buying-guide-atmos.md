@@ -6,7 +6,7 @@ category: "home-cinema-guides"
 author: "BT Showroom Test Bench"
 date: "2026-12-03"
 tags: ["soundbar", "audio", "buying guide"]
-featuredImage: "https://images.unsplash.com/photo-1535016120720-40c646be5580?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHxwcm9qZWN0b3IlMjBob21lJTIwdGhlYXRlcnxlbnwwfDB8fHwxNzk2OTE4ODU4fDA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/home-cinema-guides/seed_65f7d788be.jpg"
 ---
 
 # Soundbar Buying Guide: Dolby Atmos Without the Confusion

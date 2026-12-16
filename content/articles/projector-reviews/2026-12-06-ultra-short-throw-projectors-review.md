@@ -8,7 +8,7 @@ date: "2026-12-06"
 tags: ["projector", "ust", "review", "home cinema"]
 rating: 4.1
 price: "from £899"
-featuredImage: "https://images.unsplash.com/photo-1721733258410-35e699661ad6?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHw0fHxwcm9qZWN0b3IlMjBob21lJTIwdGhlYXRlcnxlbnwwfDB8fHwxNzk2OTE4ODU4fDA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/projector-reviews/seed_6ab702f2c5.jpg"
 ---
 
 # Ultra-Short-Throw Projectors: Living Room Cinema Without the Ceiling Mount

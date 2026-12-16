@@ -6,7 +6,7 @@ category: "home-cinema-guides"
 author: "BT Showroom Test Bench"
 date: "2026-12-09"
 tags: ["projector", "home cinema", "buying guide"]
-featuredImage: "https://images.unsplash.com/photo-1586899028174-e7098604235b?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHx3YXRjaGluZyUyMHR2JTIwbGl2aW5nJTIwcm9vbXxlbnwwfDB8fHwxNzk2OTE3NDA3fDA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/home-cinema-guides/seed_d59bddd1d3.jpg"
 ---
 
 # Projector or TV? How to Choose Your Big Screen

@@ -8,7 +8,7 @@ date: "2026-12-08"
 tags: ["tv", "oled", "qled", "mini-led", "comparison"]
 rating: 4.7
 price: "from £649"
-featuredImage: "https://images.unsplash.com/photo-1692188071339-2825a8a997f1?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHx3YXRjaGluZyUyMHR2JTIwbGl2aW5nJTIwcm9vbXxlbnwwfDB8fHwxNzk2OTE3NDA3fDA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/tv-reviews/seed_2740fa7665.jpg"
 pinned: true
 ---
 
