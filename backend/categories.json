@@ -1,58 +1,66 @@
-[
-  {
-    "slug": "tv-reviews",
-    "name": "TV Reviews",
-    "keywords": [
-      "best 4k tv 2026",
-      "oled vs qled",
-      "tv picture quality test",
-      "budget smart tv",
-      "65 inch tv review",
-      "mini led tv review"
-    ]
-  },
-  {
-    "slug": "projector-reviews",
-    "name": "Projector Reviews",
-    "keywords": [
-      "best home projector",
-      "4k projector review",
-      "short throw projector",
-      "projector vs tv",
-      "gaming projector review"
-    ]
-  },
-  {
-    "slug": "home-cinema-guides",
-    "name": "Home Cinema Guides",
-    "keywords": [
-      "home cinema setup guide",
-      "soundbar buying guide",
-      "av receiver explained",
-      "home theater on a budget",
-      "speaker placement tips"
-    ]
-  },
-  {
-    "slug": "soundbar-reviews",
-    "name": "Soundbar Reviews",
-    "keywords": [
-      "best soundbar under 200",
-      "dolby atmos soundbar review",
-      "soundbar comparison",
-      "budget soundbar review",
-      "tv soundbar test"
-    ]
-  },
-  {
-    "slug": "av-buying-guides",
-    "name": "AV Buying Guides",
-    "keywords": [
-      "how to choose soundbar",
-      "av buying guide",
-      "home cinema buying guide",
-      "speaker buying tips",
-      "when to buy tv guide"
-    ]
-  }
-]
+{
+  "market": "UK",
+  "industry": "TVs, projectors and home cinema",
+  "rss_sources": [
+    "https://www.cnet.com/rss/news/",
+    "https://www.digitaltrends.com/feed/",
+    "https://www.techradar.com/rss"
+  ],
+  "categories": [
+    {
+      "slug": "tv-reviews",
+      "name": "TV Reviews",
+      "keywords": [
+        "best value 4k tv",
+        "oled vs qled review",
+        "tv picture quality comparison",
+        "budget tv worth it",
+        "65 inch tv comparison"
+      ]
+    },
+    {
+      "slug": "projector-reviews",
+      "name": "Projector Reviews",
+      "keywords": [
+        "best budget projector review",
+        "projector vs tv comparison",
+        "4k projector worth the money",
+        "short throw projector review",
+        "projector brightness explained"
+      ]
+    },
+    {
+      "slug": "home-cinema-guides",
+      "name": "Home Cinema Guides",
+      "keywords": [
+        "home cinema setup guide",
+        "av receiver buying guide",
+        "home cinema on a budget",
+        "screen size guide",
+        "hdmi cable guide"
+      ]
+    },
+    {
+      "slug": "soundbar-reviews",
+      "name": "Soundbar Reviews",
+      "keywords": [
+        "best soundbar for tv",
+        "soundbar vs speakers comparison",
+        "dolby atmos soundbar review",
+        "budget soundbar worth it",
+        "soundbar brand comparison"
+      ]
+    },
+    {
+      "slug": "av-buying-guides",
+      "name": "AV Buying Guides",
+      "keywords": [
+        "tv buying guide",
+        "avoid tv marketing traps",
+        "refurbished tv worth it",
+        "warranty on av gear",
+        "tv size for room guide"
+      ]
+    }
+  ]
+}

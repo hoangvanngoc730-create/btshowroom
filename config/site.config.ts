@@ -18,35 +18,34 @@ export const siteConfig: SiteConfig = {
       id: 'category-1',
       name: 'TV Reviews',
       slug: 'tv-reviews',
-      description: 'TV Reviews articles and buying advice',
+      description: 'Television reviews with honest verdicts on picture quality and value',
     },
     {
       id: 'category-2',
       name: 'Projector Reviews',
       slug: 'projector-reviews',
-      description: 'Projector Reviews articles and buying advice',
+      description: 'Projector reviews for cinema rooms and living spaces',
     },
     {
       id: 'category-3',
       name: 'Home Cinema Guides',
       slug: 'home-cinema-guides',
-      description: 'Home Cinema Guides articles and buying advice',
+      description: 'Building a home cinema the sensible way',
     },
     {
       id: 'category-4',
       name: 'Soundbar Reviews',
       slug: 'soundbar-reviews',
-      description: 'Soundbar Reviews articles and buying advice',
+      description: 'Soundbars and audio upgrades tested side by side',
     },
     {
       id: 'category-5',
       name: 'AV Buying Guides',
       slug: 'av-buying-guides',
-      description: 'AV Buying Guides articles and buying advice',
+      description: 'What to check before buying AV kit',
     },
   ],
 };
-
 
 /** 分类 slug → 展示名（文章卡片/标签等处避免直接显示 slug） */
 export function categoryName(slug: string): string {

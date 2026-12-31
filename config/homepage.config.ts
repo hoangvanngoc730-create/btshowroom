@@ -23,8 +23,8 @@ export const homepageConfig = {
   },
 
   categoryMapping: {
-    destinations: ["tv","projector","review"],
-    guides: ["home-cinema","guide","setup"],
+    destinations: ["tv-review","projector-review","soundbar-review"],
+    guides: ["guide","buying"],
   },
 
   autoDetection: {
@@ -34,27 +34,27 @@ export const homepageConfig = {
   },
 
   copy: {
-    heroSubtitle: 'TV, Projector & Home Cinema Reviews',
-    heroFallbackDescription: 'The big screens compared: OLED, QLED, projectors and home cinema gear.',
+    heroSubtitle: 'Trusted Reviews & Honest Verdicts',
+    heroFallbackDescription: 'Independent reviews and comparisons from BT Showroom.',
     heroCtaText: 'Read The Review',
 
-    featuredEyebrow: 'Test Bench',
-    featuredTitle: 'Top Picks This Month',
+    featuredEyebrow: "What's Hot",
+    featuredTitle: 'Featured Reviews',
 
-    destinationsEyebrow: 'Screens',
-    destinationsTitle: 'Latest Screen Reviews',
-    destinationsSubtitle: 'OLED, QLED and projectors from our test bench',
+    destinationsEyebrow: 'Head-to-Head',
+    destinationsTitle: 'Comparisons & Verdicts',
+    destinationsSubtitle: 'Projector Reviews tested side by side, priced honestly',
 
-    guidesEyebrow: 'Set Up',
-    guidesTitle: 'Home Cinema Setup Guides',
+    guidesEyebrow: 'Decide',
+    guidesTitle: 'Buying Guides',
 
-    latestEyebrow: 'New',
-    latestTitle: 'Latest AV Articles',
+    latestEyebrow: 'Fresh',
+    latestTitle: 'Latest Reviews & Comparisons',
 
-    emptyStateTitle: 'Opening The Showroom',
-    emptyStateDescription: 'Our AV testers are calibrating the first reviews. Doors open soon.',
+    emptyStateTitle: 'Reviews In Progress',
+    emptyStateDescription: 'Our review bench is working on the next batch of comparisons.',
 
-    newsletterTitle: 'Better Picture, Better Sound',
-    newsletterDescription: 'Screen reviews and setup guides, straight to your inbox',
+    newsletterTitle: 'Don\'t Buy The Wrong One',
+    newsletterDescription: 'Weekly verdicts, price checks and new comparisons',
   },
 };
