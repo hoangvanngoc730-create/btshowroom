@@ -1,7 +1,7 @@
 ---
 title: "OLED vs QLED vs Mini-LED: Which TV Tech Should You Buy?"
 slug: "oled-vs-qled-vs-mini-led"
-excerpt: "The three big TV technologies compared in plain English: picture quality in a bright room, gaming latency, burn-in risk and the price reality of 2025 panels."
+excerpt: "The three big TV technologies compared in plain English: picture quality in a bright room, gaming latency, burn-in risk and the price reality panels."
 category: "tv-reviews"
 author: "BT Showroom Test Bench"
 date: "2025-05-13"
